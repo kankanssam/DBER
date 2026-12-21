@@ -176,7 +176,7 @@
     <script type="module">
         // --- ⚠️ 중요: 여기에 Google Apps Script 웹 앱 URL을 붙여넣으세요 ---
         // (예시: "https://script.google.com/macros/s/AKfy.../exec")
-        const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwcoWf-QDot42SeGz7WT5-ONyhtmQBYj9n8fAJCBC5xtVOHPaiG0lfqY5wDUKKeoMCGbw/exec"; // (사용자 URL 예시)
+        const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwbclzrUmYT9sqmBfmkrRRyH3HBl_4BV8X1_FDtD79WXw07R7kzeNjngCNV0FsbgLcl/exec"; // (사용자 URL 예시)
 
         // --- DOM 요소 ---
         const loadingOverlay = document.getElementById('loading-overlay');
@@ -193,7 +193,7 @@
             event.preventDefault(); // 폼 기본 제출 방지
 
             // URL이 기본값인지 확인
-            if (WEB_APP_URL.includes("hhttps://script.google.com/macros/s/AKfycbwcoWf-QDot42SeGz7WT5-ONyhtmQBYj9n8fAJCBC5xtVOHPaiG0lfqY5wDUKKeoMCGbw/exec") || WEB_APP_URL.length < 50) {
+            if (WEB_APP_URL.includes("https://script.google.com/macros/s/AKfycbwbclzrUmYT9sqmBfmkrRRyH3HBl_4BV8X1_FDtD79WXw07R7kzeNjngCNV0FsbgLcl/exec") || WEB_APP_URL.length < 50) {
                 alert("HTML 파일의 WEB_APP_URL 변수에 Apps Script URL을 입력해야 합니다.");
                 return;
             }
